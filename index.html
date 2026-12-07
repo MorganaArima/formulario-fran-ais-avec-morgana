@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<base target="_top">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Français avec Morgana</title>
+
+<style>
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+padding: 35px 18px;
+background: #DCE3E8;
+font-family: Arial, sans-serif;
+color: #34495E;
+}
+
+.container {
+width: 100%;
+max-width: 650px;
+margin: 35px auto;
+padding: 55px 45px;
+background: #FAF9F6;
+border-radius: 20px;
+box-shadow: 0 12px 35px rgba(52, 75, 89, 0.12);
+}
+
+.simbolo {
+text-align: center;
+font-size: 32px;
+margin-bottom: 12px;
+opacity: 0.85;
+}
+
+.marca {
+text-align: center;
+font-size: 12px;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: #718895;
+margin-bottom: 15px;
+}
+
+h1 {
+text-align: center;
+font-family: Georgia, serif;
+font-size: 36px;
+font-weight: normal;
+line-height: 1.3;
+color: #526F7D;
+margin: 0 0 5px;
+}
+
+.slogan {
+text-align: center;
+font-family: Georgia, serif;
+font-style: italic;
+font-size: 15px;
+color: #9AA9AD;
+margin-bottom: 25px;
+}
+
+.linha {
+width: 55px;
+height: 2px;
+background: #718895;
+margin: 0 auto 28px;
+}
+
+.boas-vindas {
+text-align: center;
+font-size: 18px;
+line-height: 1.8;
+color: #435B6B;
+margin-bottom: 25px;
+}
+
+label {
+display: block;
+font-size: 17px;
+font-weight: bold;
+margin-bottom: 10px;
+color: #526D80;
+letter-spacing: 0.2px;
+}
+
+input,
+select,
+textarea {
+width: 100%;
+padding: 15px;
+margin-bottom: 22px;
+border: 1px solid #D5DEE4;
+border-radius: 9px;
+background: #FFFFFF;
+color: #34495E;
+font-size: 15px;
+outline: none;
+transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+border-color: #718895;
+background: #FFFFFF;
+box-shadow: 0 0 0 3px rgba(113, 136, 149, 0.12);
+}
+
+textarea {
+min-height: 95px;
+resize: vertical;
+font-family: Arial, sans-serif;
+}
+
+button {
+width: 100%;
+padding: 16px;
+background: #526D80;
+color: #FFFFFF;
+border: none;
+border-radius: 10px;
+font-size: 16px;
+font-weight: bold;
+letter-spacing: 0.5px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background: #40596B;
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(52, 75, 89, 0.18);
+}
+
+button:disabled {
+opacity: 0.6;
+cursor: wait;
+}
+
+.rodape {
+text-align: center;
+margin-top: 28px;
+font-family: Georgia, serif;
+font-size: 19px;
+line-height: 1.4;
+color: #9AA9AD;
+}
+
+.mensagem-sucesso {
+display: none;
+width: 100%;
+box-sizing: border-box;
+text-align: center;
+padding: 30px 15px;
+margin-top: 20px;
+background: #F3F0E9;
+border-radius: 10px;
+color: #526F7D;
+font-family: Georgia, serif;
+font-size: 19px;
+line-height: 1.8;
+}
+
+/* AJUSTES PARA CELULAR */
+
+@media (max-width: 1000px) {
+
+body {
+padding: 0;
+}
+
+.container {
+width: calc(100% - 20px);
+max-width: none;
+margin: 10px auto;
+padding: 30px 22px;
+border-radius: 12px;
+box-shadow: none;
+}
+
+.simbolo {
+font-size: 36px;
+}
+
+.marca {
+font-size: 13px;
+}
+
+h1 {
+font-size: 36px;
+}
+
+.slogan {
+font-size: 18px;
+}
+
+.boas-vindas {
+font-size: 18px;
+}
+
+label {
+font-size: 17px;
+}
+
+input,
+select,
+textarea {
+font-size: 17px;
+padding: 17px;
+}
+
+button {
+font-size: 18px;
+padding: 18px;
+}
+
+.rodape {
+font-size: 18px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="simbolo">
+🌵
+</div>
+
+<div class="marca">
+Français avec Morgana
+</div>
+
+<h1>Bienvenue !</h1>
+
+<div class="slogan">
+Français além do óbvio.
+</div>
+
+<div class="linha"></div>
+
+<div class="boas-vindas">
+Vamos começar sua jornada no francês?
+<br>
+Quero conhecer você e seus objetivos!
+</div>
+
+<form id="formulario">
+
+<label for="nome">Seu nome completo</label>
+<input
+type="text"
+id="nome"
+placeholder="Como você se chama?"
+required
+>
+
+<label for="idade">Qual é a sua idade?</label>
+<input
+type="number"
+id="idade"
+placeholder="Sua idade"
+min="1"
+required
+>
+
+<label for="email">Qual é o seu e-mail?</label>
+<input
+type="email"
+id="email"
+placeholder="seuemail@exemplo.com"
+required
+>
+
+<label for="nivel">Qual é o seu nível de francês?</label>
+
+<select id="nivel" required>
+<option value="">Escolha uma opção</option>
+<option value="Iniciante">Iniciante</option>
+<option value="Básico">Básico</option>
+<option value="Intermediário">Intermediário</option>
+<option value="Avançado">Avançado</option>
+<option value="Já estudo, mas preciso praticar">
+Já estudo, mas preciso praticar
+</option>
+</select>
+
+<label for="objetivo">
+Qual é o seu principal objetivo ao aprender francês?
+</label>
+
+<textarea
+id="objetivo"
+placeholder="Conte um pouquinho sobre seus objetivos..."
+required
+></textarea>
+
+<button type="submit" id="botao">
+ENVIAR MINHAS RESPOSTAS ♥
+</button>
+
+</form>
+
+<div id="mensagem" class="mensagem-sucesso"></div>
+
+<div class="rodape">
+Oser parler français. 🌵
+<br>
+Français avec Morgana
+</div>
+
+</div>
+
+<script>
+
+const formulario = document.getElementById("formulario");
+const botao = document.getElementById("botao");
+
+formulario.addEventListener("submit", function(event) {
+
+event.preventDefault();
+
+botao.disabled = true;
+botao.innerText = "ENVIANDO...";
+
+const dados = {
+nome: document.getElementById("nome").value,
+idade: document.getElementById("idade").value,
+email: document.getElementById("email").value,
+nivel: document.getElementById("nivel").value,
+objetivo: document.getElementById("objetivo").value
+};
+
+google.script.run
+
+.withSuccessHandler(function(resposta) {
+
+formulario.style.display = "none";
+
+const mensagem = document.getElementById("mensagem");
+
+mensagem.style.display = "block";
+
+mensagem.innerHTML = `
+<div class="sucesso-simbolo">🌵</div>
+
+<h2>Merci pour votre confiance !</h2>
+
+Que bom ter você aqui!
+
+<br>
+
+Recebemos suas respostas com carinho.
+
+<br><br>
+
+<span class="sucesso-destaque">
+Cada jornada começa com um primeiro passo.
+</span>
+
+<br><br>
+
+Em breve entraremos em contato.
+
+<br><br>
+
+À très bientôt ! 
+`;
+
+
+})
+
+.withFailureHandler(function(erro) {
+
+botao.disabled = false;
+botao.innerText = "ENVIAR MINHAS RESPOSTAS ♥";
+
+alert(
+"Ops! Não foi possível enviar suas respostas. Tente novamente."
+);
+
+console.error(erro);
+
+})
+
+.salvarResposta(dados);
+
+});
+
+</script>
+
+</body>
+</html>
