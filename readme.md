@@ -1,19 +1,23 @@
- Français avec Morgana
-Formulário de inscrição para alunos de francês.
-Este projeto foi desenvolvido para facilitar o primeiro contato com novos alunos e conhecer seus objetivos de aprendizagem.
+ Français avec Morgana 
+Project Description
+Français avec Morgana is an online French course registration form designed to make the first contact with new students easier and help identify their learning goals.
 
-🚀 Funcionalidades
-Cadastro de nome completo.
+This project was developed to simplify student registration and collect essential information about each student's learning journey.
 
-Identificação da idade.
+🚀 Features
+Full name registration.
 
-Coleta de e-mail.
+Age identification.
 
-Seleção do nível de francês.
+Email collection.
 
-Campo para descrever objetivos pessoais.
+French proficiency level identification.
 
-💻 Tecnologias utilizadas
+Learning goals and objectives.
+
+Automatic form submission and data processing.
+
+💻 Technologies Used
 HTML5
 
 CSS3
@@ -24,17 +28,9 @@ Google Apps Script
 
 Google Sheets
 
-⚙️ Como funciona?
-O formulário coleta as informações preenchidas pelo aluno e utiliza o Google Apps Script para processar e armazenar as respostas em uma planilha do Google Sheets.
+🎯 Project Purpose
+The main goal of this project is to improve the student registration process and create a more organized and efficient experience for both students and the teacher.
 
-🎨 Identidade visual
-
-Projeto desenvolvido com uma identidade visual minimalista, elegante e responsiva.
-
-Français avec Morgana — Francês além do óbvio. 🌵
-
-
-
-Projeto desenvolvido com uma identidade visual minimalista, elegante e responsiva.
-
-Français avec Morgana — Francês além do óbvio. 🌵
+👩‍💻 Developer
+Morgana Arima
+Français avec Morgana – French beyond the obvious. — Francês além do óbvio. 🌵
